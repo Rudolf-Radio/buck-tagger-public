@@ -3,7 +3,7 @@
 You can use the phone app on its own, or alongside Buck Tagger on your computer. With the computer app, your photos,
 sites, marks and trails sync between the two.
 
-**Download:** [BuckTagger-phone.apk](../../releases/latest/download/BuckTagger-phone.apk) (111 MB, version 1.70)
+**Download:** [BuckTagger-phone.apk](../../releases/latest/download/BuckTagger-phone.apk) (113 MB, version 1.94)
 
 **You need:** an Android phone with Android 5 or newer and about 400 MB of free space. iPhones aren't supported.
 
